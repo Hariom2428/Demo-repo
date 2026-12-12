@@ -1,2 +1,2 @@
 # Demo-repo
-this is demo repo for practice
+this is demo repo for practice.
